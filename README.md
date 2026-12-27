@@ -5,7 +5,7 @@ Welcome to my learning journey in Data Analytics — exploring Python, SQL, stat
 
 ## 🚀 About Me
 - Bachelor in Computer Applications graduate
-- Currently pursuing Data Analytics
+- Currently pursuing Data Science With AI
 - Building skills in Python, SQL, Tableau, Power BI, and machine learning basics
 - Passionate about transforming raw data into meaningful insights
 ## 🌐 Socials:
