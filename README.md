@@ -1,5 +1,5 @@
 # Hey👋, I'm Shabuddin Ansari
-Welcome to my learning journey in Data Analytics — exploring Python, SQL, statistics, and visualization to turn raw data into actionable insights.
+Welcome to my learning journey in Data Science — exploring Python, SQL, statistics, and visualization to turn raw data into actionable insights.
 
 ---
 
